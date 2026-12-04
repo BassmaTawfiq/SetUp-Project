@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StepUp - Learn Today, Build Tomorrow</title>
+
+    <link rel="stylesheet" href="./dist/output.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-[#FAF9FF] font-['DM_Sans'] text-[#20203A]">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-50 border-b border-[#EFEDFA] bg-white/95 backdrop-blur">
+
+        <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4">
+
+            <!-- Logo -->
+            <a href="#home" class="flex items-center gap-2">
+                <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-[#7257F5] text-lg font-extrabold text-white">
+                    S
+                </span>
+
+                <span class="text-xl font-extrabold text-[#20203A]">
+                    StepUp
+                </span>
+            </a>
+
+
+            <!-- Desktop Navigation -->
+            <div class="hidden items-center gap-7 md:flex">
+
+                <a href="#home" class="text-sm font-semibold text-[#7257F5] transition hover:text-[#5540D5]">
+                    Home
+                </a>
+
+                <a href="#categories" class="text-sm text-[#77768B] transition hover:text-[#7257F5]">
+                    Categories
+                </a>
+
+                <a href="#courses" class="text-sm text-[#77768B] transition hover:text-[#7257F5]">
+                    Courses
+                </a>
+
+                <a href="#about" class="text-sm text-[#77768B] transition hover:text-[#7257F5]">
+                    About
+                </a>
+
+                <a href="#reviews" class="text-sm text-[#77768B] transition hover:text-[#7257F5]">
+                    Reviews
+                </a>
+
+            </div>
+
+
+            <!-- Navigation Actions -->
+            <div class="hidden items-center gap-3 md:flex">
+
+                <a href="#courses" class="rounded-xl border border-[#EAE8F5] px-5 py-2.5 text-sm font-bold text-[#20203A] transition hover:border-[#7257F5] hover:text-[#7257F5]">
+                    Log in
+                </a>
+
+                <a href="#courses" class="rounded-xl bg-[#7257F5] px-5 py-2.5 text-sm font-bold text-white transition hover:bg-[#5B43DC]">
+                    Start learning
+                </a>
+
+            </div>
+
+
+            <!-- Mobile Navigation -->
+            <details class="relative md:hidden">
+
+                <summary class="cursor-pointer list-none rounded-lg border border-[#EAE8F5] px-4 py-2 text-sm font-bold text-[#7257F5]">
+                    Menu ☰
+                </summary>
+
+                <div class="absolute right-0 top-12 flex w-52 flex-col gap-4 rounded-2xl border border-[#EFEDFA] bg-white p-5 shadow-xl">
+
+                    <a href="#home" class="text-sm font-semibold hover:text-[#7257F5]">Home</a>
+                    <a href="#categories" class="text-sm hover:text-[#7257F5]">Categories</a>
+                    <a href="#courses" class="text-sm hover:text-[#7257F5]">Courses</a>
+                    <a href="#about" class="text-sm hover:text-[#7257F5]">About</a>
+                    <a href="#reviews" class="text-sm hover:text-[#7257F5]">Reviews</a>
+
+                    <div class="border-t border-gray-100 pt-3">
+                        <a href="#courses" class="block text-sm font-bold text-[#7257F5]">Log in</a>
+                        <a href="#courses" class="mt-3 block rounded-lg bg-[#7257F5] px-4 py-3 text-center text-sm font-bold text-white">
+                            Start learning
+                        </a>
+                    </div>
+
+                </div>
+
+            </details>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <section id="home" class="scroll-mt-24 overflow-hidden bg-[#FAF9FF] px-5 py-16 md:py-20">
+
+        <div class="mx-auto grid max-w-7xl items-center gap-12 md:grid-cols-2">
+
+            <!-- Hero Content -->
+            <div>
+
+                <span class="inline-flex items-center gap-2 rounded-full bg-[#F0ECFF] px-4 py-2 text-xs font-bold text-[#7257F5]">
+                    <span class="h-2 w-2 rounded-full bg-[#917BFF]"></span> Your place to learn and grow
+                </span>
+
+                <h1 class="mt-6 max-w-xl text-4xl font-extrabold leading-[1.2] tracking-tight text-[#20203A] sm:text-5xl lg:text-6xl">
+
+                    Every new skill is a
+
+                    <span class="text-[#7257F5]">
+                        step toward a
+                    </span> brighter future.
+
+                </h1>
+
+                <p class="mt-6 max-w-lg text-sm leading-7 text-[#89889D] md:text-base">
+                    Learn from industry experts, build practical skills at your own pace, and get closer to the opportunities you want.
+                </p>
+
+
+                <!-- Hero Buttons -->
+                <div class="mt-7 flex flex-wrap gap-3">
+
+                    <a href="#courses" class="rounded-xl bg-[#7257F5] px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-[#7257F5]/20 transition hover:-translate-y-1 hover:bg-[#5B43DC]">
+                        Explore courses →
+                    </a>
+
+                    <a href="#about" class="rounded-xl border border-[#EAE8F5] bg-white px-6 py-3.5 text-sm font-bold text-[#20203A] transition hover:border-[#7257F5] hover:text-[#7257F5]">
+                        Learn more
+                    </a>
+
+                </div>
+
+
+                <!-- Learners -->
+                <div class="mt-9 flex items-center gap-3">
+
+                    <div class="flex -space-x-3">
+
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100" alt="Learner" class="h-9 w-9 rounded-full border-2 border-white object-cover">
+
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100" alt="Learner" class="h-9 w-9 rounded-full border-2 border-white object-cover">
+
+                        <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=100" alt="Learner" class="h-9 w-9 rounded-full border-2 border-white object-cover">
+
+                    </div>
+
+                    <p class="text-xs text-[#89889D]">
+                        <span class="font-extrabold text-[#20203A]">12,000+ learners</span> have started their journey
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Hero Image -->
+            <div class="relative mx-auto w-full max-w-xl">
+
+                <div class="absolute -right-5 top-0 h-48 w-48 rounded-full bg-[#E8E0FF] blur-3xl"></div>
+
+                <div class="absolute -bottom-8 left-0 h-48 w-48 rounded-full bg-[#E9E5FF] blur-3xl"></div>
+
+                <div class="relative mx-auto max-w-md">
+
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900" alt="Student learning using a laptop" class="h-[320px] w-full rounded-[2rem] border-[7px] border-white object-cover shadow-2xl md:h-[390px]">
+
+
+                    <!-- Learning Card -->
+                    <div class="absolute -left-5 top-8 flex items-center gap-3 rounded-xl bg-white p-4 shadow-xl md:-left-8">
+
+                        <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-[#FFF4DC] text-lg text-[#E7A92D]">
+                            ✦
+                        </span>
+
+                        <div>
+                            <p class="text-xs font-extrabold text-[#20203A]">
+                                Learn your way
+                            </p>
+
+                            <p class="mt-1 text-[10px] text-[#9695A7]">
+                                Anytime, anywhere
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Rating Card -->
+                    <div class="absolute -bottom-6 right-0 rounded-xl bg-white px-5 py-3 shadow-xl md:-right-7">
+
+                        <div class="flex items-center gap-2">
+
+                            <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-[#FFF4DC] text-[#E7A92D]">
+                                ★
+                            </span>
+
+                            <div>
+                                <p class="text-xs font-extrabold text-[#20203A]">
+                                    4.9 out of 5
+                                </p>
+
+                                <p class="mt-1 text-[10px] tracking-widest text-[#F2AF35]">
+                                    ★★★★★
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Trusted Companies -->
+    <section class="border-y border-[#EFEDFA] bg-white px-5 py-6">
+
+        <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 md:flex-row">
+
+            <p class="text-xs font-semibold text-[#9695A7]">
+                Skills that open doors at leading companies
+            </p>
+
+            <div class="flex flex-wrap items-center justify-center gap-7 text-sm font-extrabold text-[#77768B] md:gap-10">
+
+                <span>Google</span>
+
+                <span class="font-serif italic">Microsoft</span>
+
+                <span class="tracking-widest">CANVA</span>
+
+                <span>HubSpot</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Categories Section -->
+    <section id="categories" class="scroll-mt-24 bg-[#FAF9FF] px-5 py-20 md:py-24">
+
+        <div class="mx-auto max-w-7xl">
+
+            <div class="text-center">
+
+                <span class="text-xs font-bold text-[#7257F5]">
+                    ● Choose your path
+                </span>
+
+                <h2 class="mt-3 text-2xl font-extrabold text-[#20203A] md:text-4xl">
+                    Find a field that fits your ambition
+                </h2>
+
+                <p class="mt-4 text-sm text-[#9291A6]">
+                    Start with what inspires you. We'll help you turn it into an in-demand skill.
+                </p>
+
+            </div>
+
+
+            <!-- Category Cards -->
+            <div class="mt-12 grid grid-cols-2 gap-4 lg:grid-cols-4">
+
+
+                <!-- Technology -->
+                <a href="#courses" class="flex items-center gap-3 rounded-2xl border border-[#EFEDFA] bg-white p-4 transition hover:-translate-y-1 hover:shadow-lg">
+
+                    <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#EAE8FF] text-xl">
+                        💻
+                    </span>
+
+                    <div>
+                        <h3 class="text-sm font-extrabold">Tech</h3>
+                        <p class="mt-1 text-xs text-[#9695A7]">24 courses</p>
+                    </div>
+
+                </a>
+
+
+                <!-- Creativity -->
+                <a href="#courses" class="flex items-center gap-3 rounded-2xl border border-[#EFEDFA] bg-white p-4 transition hover:-translate-y-1 hover:shadow-lg">
+
+                    <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#FFF0E9] text-xl">
+                        🎨
+                    </span>
+
+                    <div>
+                        <h3 class="text-sm font-extrabold">Creativity</h3>
+                        <p class="mt-1 text-xs text-[#9695A7]">18 courses</p>
+                    </div>
+
+                </a>
+
+
+                <!-- Marketing -->
+                <a href="#courses" class="flex items-center gap-3 rounded-2xl border border-[#EFEDFA] bg-white p-4 transition hover:-translate-y-1 hover:shadow-lg">
+
+                    <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#E8F7EF] text-xl">
+                        📈
+                    </span>
+
+                    <div>
+                        <h3 class="text-sm font-extrabold">Marketing</h3>
+                        <p class="mt-1 text-xs text-[#9695A7]">32 courses</p>
+                    </div>
+
+                </a>
+
+
+                <!-- Content -->
+                <a href="#courses" class="flex items-center gap-3 rounded-2xl border border-[#EFEDFA] bg-white p-4 transition hover:-translate-y-1 hover:shadow-lg">
+
+                    <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#FFF5DC] text-xl">
+                        📷
+                    </span>
+
+                    <div>
+                        <h3 class="text-sm font-extrabold">& Content</h3>
+                        <p class="mt-1 text-xs text-[#9695A7]">15 courses</p>
+                    </div>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Courses Section -->
+    <section id="courses" class="scroll-mt-24 bg-[#F4F2FF] px-5 py-20 md:py-24">
+
+        <div class="mx-auto max-w-7xl">
+
+            <!-- Courses Heading -->
+            <div class="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+
+                <div>
+
+                    <span class="text-xs font-bold text-[#7257F5]">
+                        ● Handpicked for you
+                    </span>
+
+                    <h2 class="mt-3 text-2xl font-extrabold text-[#20203A] md:text-4xl">
+                        Courses that move you forward
+                    </h2>
+
+                    <p class="mt-4 text-sm text-[#9291A6]">
+                        Practical lessons from real experts, at a pace that works for you.
+                    </p>
+
+                </div>
+
+                <a href="#categories" class="inline-flex items-center gap-2 self-start rounded-xl border border-[#EAE8F5] bg-white px-5 py-3 text-xs font-bold text-[#20203A] transition hover:border-[#7257F5] hover:text-[#7257F5] sm:self-auto">
+                    View all courses →
+                </a>
+
+            </div>
+
+
+            <!-- Course Cards -->
+            <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+
+
+                <!-- Course 1 -->
+                <article class="overflow-hidden rounded-2xl border border-[#EFEDFA] bg-white transition hover:-translate-y-1 hover:shadow-xl">
+
+                    <div class="relative">
+
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800" alt="Digital marketing course" class="h-52 w-full object-cover">
+
+                        <span class="absolute left-4 top-4 rounded-full bg-white px-3 py-1 text-[10px] font-extrabold text-[#7257F5] shadow">
+                            Bestseller
+                        </span>
+
+                    </div>
+
+
+                    <div class="p-5">
+
+                        <div class="flex items-center justify-between text-[10px] text-[#9291A6]">
+
+                            <span>◷ 8 hours</span>
+
+                            <span>★ 4.9 (240)</span>
+
+                        </div>
+
+                        <h3 class="mt-4 text-base font-extrabold leading-6 text-[#20203A]">
+                            Digital Marketing: From Basics to Pro
+                        </h3>
+
+
+                        <div class="mt-4 flex items-center gap-2">
+
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100" alt="Ahmed Sami" class="h-7 w-7 rounded-full object-cover">
+
+                            <p class="text-[10px] text-[#9291A6]">
+                                Ahmed Sami - Marketing expert
+                            </p>
+
+                        </div>
+
+
+                        <div class="mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-[#F0EFF6] pt-4">
+
+                            <div class="flex items-center gap-2">
+                                <span class="text-sm font-extrabold text-[#7257F5]">
+                                    499 EGP
+                                </span>
+
+                                <span class="text-[10px] text-[#B8B6C5] line-through">
+                                    799 EGP
+                                </span>
+                            </div>
+
+                            <a href="#courses" class="text-[10px] font-bold text-[#7257F5] hover:underline">
+                                Course details →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Course 2 -->
+                <article class="overflow-hidden rounded-2xl border border-[#EFEDFA] bg-white transition hover:-translate-y-1 hover:shadow-xl">
+
+                    <div class="relative">
+
+                        <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=800" alt="Graphic design course" class="h-52 w-full object-cover">
+
+                        <span class="absolute left-4 top-4 rounded-full bg-white px-3 py-1 text-[10px] font-extrabold text-[#7257F5] shadow">
+                            New
+                        </span>
+
+                    </div>
+
+
+                    <div class="p-5">
+
+                        <div class="flex items-center justify-between text-[10px] text-[#9291A6]">
+
+                            <span>◷ 12 hours</span>
+
+                            <span>★ 4.8 (186)</span>
+
+                        </div>
+
+                        <h3 class="mt-4 text-base font-extrabold leading-6 text-[#20203A]">
+                            Graphic Design & Figma Fundamentals
+                        </h3>
+
+
+                        <div class="mt-4 flex items-center gap-2">
+
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100" alt="Sarah Adel" class="h-7 w-7 rounded-full object-cover">
+
+                            <p class="text-[10px] text-[#9291A6]">
+                                Sarah Adel - Product designer
+                            </p>
+
+                        </div>
+
+
+                        <div class="mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-[#F0EFF6] pt-4">
+
+                            <div class="flex items-center gap-2">
+                                <span class="text-sm font-extrabold text-[#7257F5]">
+                                    599 EGP
+                                </span>
+
+                                <span class="text-[10px] text-[#B8B6C5] line-through">
+                                    899 EGP
+                                </span>
+                            </div>
+
+                            <a href="#courses" class="text-[10px] font-bold text-[#7257F5] hover:underline">
+                                Course details →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Course 3 -->
+                <article class="overflow-hidden rounded-2xl border border-[#EFEDFA] bg-white transition hover:-translate-y-1 hover:shadow-xl">
+
+                    <div class="relative">
+
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800" alt="Web development course" class="h-52 w-full object-cover">
+
+                        <span class="absolute left-4 top-4 rounded-full bg-white px-3 py-1 text-[10px] font-extrabold text-[#7257F5] shadow">
+                            Beginner Friendly
+                        </span>
+
+                    </div>
+
+
+                    <div class="p-5">
+
+                        <div class="flex items-center justify-between text-[10px] text-[#9291A6]">
+
+                            <span>◷ 16 hours</span>
+
+                            <span>★ 5.0 (128)</span>
+
+                        </div>
+
+                        <h3 class="mt-4 text-base font-extrabold leading-6 text-[#20203A]">
+                            Build Your First Website with HTML & CSS
+                        </h3>
+
+
+                        <div class="mt-4 flex items-center gap-2">
+
+                            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100" alt="Karim Fouad" class="h-7 w-7 rounded-full object-cover">
+
+                            <p class="text-[10px] text-[#9291A6]">
+                                Karim Fouad - Web developer
+                            </p>
+
+                        </div>
+
+
+                        <div class="mt-5 flex flex-wrap items-center justify-between gap-2 border-t border-[#F0EFF6] pt-4">
+
+                            <div class="flex items-center gap-2">
+                                <span class="text-sm font-extrabold text-[#7257F5]">
+                                    699 EGP
+                                </span>
+
+                                <span class="text-[10px] text-[#B8B6C5] line-through">
+                                    999 EGP
+                                </span>
+                            </div>
+
+                            <a href="#courses" class="text-[10px] font-bold text-[#7257F5] hover:underline">
+                                Course details →
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="scroll-mt-24 bg-[#FAF9FF] px-5 py-20 md:py-24">
+
+        <div class="mx-auto grid max-w-7xl items-center gap-12 md:grid-cols-2 md:gap-16">
+
+            <!-- About Image -->
+            <div class="relative mx-auto w-full max-w-lg">
+
+                <div class="absolute -left-3 bottom-4 h-[88%] w-full rounded-[2rem] bg-[#E4F8EF]"></div>
+
+                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900" alt="Students learning together" class="relative z-10 h-[300px] w-full rounded-[1.5rem] border-[7px] border-white object-cover shadow-xl md:h-[390px]">
+
+            </div>
+
+
+            <!-- About Content -->
+            <div>
+
+                <span class="text-xs font-bold text-[#7257F5]">
+                    ● A better way to learn
+                </span>
+
+                <h2 class="mt-4 max-w-lg text-3xl font-extrabold leading-tight text-[#20203A] md:text-4xl">
+                    More than lessons. A new beginning.
+                </h2>
+
+                <p class="mt-5 text-sm leading-7 text-[#89889D]">
+                    Learn by doing with clear, practical lessons that help you apply new skills and build a future on your terms.
+                </p>
+
+
+                <!-- Feature 1 -->
+                <div class="mt-7 flex gap-3">
+
+                    <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#E4F8EF] text-sm font-bold text-[#39BC91]">
+                        ✓
+                    </span>
+
+                    <div>
+                        <h3 class="text-sm font-bold text-[#20203A]">
+                            Learn on your schedule
+                        </h3>
+
+                        <p class="mt-1 text-xs leading-6 text-[#9695A7]">
+                            Come back to your lessons whenever you need.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- Feature 2 -->
+                <div class="mt-5 flex gap-3">
+
+                    <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#E4F8EF] text-sm font-bold text-[#39BC91]">
+                        ✓
+                    </span>
+
+                    <div>
+                        <h3 class="text-sm font-bold text-[#20203A]">
+                            Learn from industry experts
+                        </h3>
+
+                        <p class="mt-1 text-xs leading-6 text-[#9695A7]">
+                            Get real-world insights from people in your field.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <!-- Feature 3 -->
+                <div class="mt-5 flex gap-3">
+
+                    <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#E4F8EF] text-sm font-bold text-[#39BC91]">
+                        ✓
+                    </span>
+
+                    <div>
+                        <h3 class="text-sm font-bold text-[#20203A]">
+                            Earn a certificate
+                        </h3>
+
+                        <p class="mt-1 text-xs leading-6 text-[#9695A7]">
+                            Celebrate every milestone and share your progress.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="scroll-mt-24 bg-[#F4F2FF] px-5 py-20 md:py-24">
+
+        <div class="mx-auto max-w-7xl">
+
+            <!-- Reviews Heading -->
+            <div class="text-center">
+
+                <span class="text-xs font-bold text-[#7257F5]">
+                    ● Stories from our community
+                </span>
+
+                <h2 class="mt-3 text-2xl font-extrabold text-[#20203A] md:text-4xl">
+                    Their next chapter started here
+                </h2>
+
+                <p class="mt-4 text-sm text-[#9291A6]">
+                    Every success story starts with a first step.
+                </p>
+
+            </div>
+
+
+            <!-- Reviews Cards -->
+            <div class="mt-12 grid gap-5 md:grid-cols-3">
+
+
+                <!-- Review 1 -->
+                <article class="rounded-2xl bg-white p-6 transition hover:-translate-y-1 hover:shadow-lg">
+
+                    <div class="text-sm tracking-wider text-[#F5A623]">
+                        ★★★★★
+                    </div>
+
+                    <p class="mt-5 text-sm leading-6 text-[#77768B]">
+                        "The course was incredibly hands-on. Within two months, I had my first project and the confidence to start applying for jobs."
+                    </p>
+
+                    <div class="mt-6 flex items-center gap-3">
+
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100" alt="Nourhan Khaled" class="h-10 w-10 rounded-full object-cover">
+
+                        <div>
+                            <h3 class="text-xs font-bold text-[#25243D]">
+                                Nourhan Khaled
+                            </h3>
+
+                            <p class="mt-1 text-[11px] text-[#9998A9]">
+                                Graphic design student
+                            </p>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Review 2 -->
+                <article class="rounded-2xl bg-white p-6 transition hover:-translate-y-1 hover:shadow-lg">
+
+                    <div class="text-sm tracking-wider text-[#F5A623]">
+                        ★★★★★
+                    </div>
+
+                    <p class="mt-5 text-sm leading-6 text-[#77768B]">
+                        "I finally found clear, well-structured lessons. I learned at my own pace and revisited lessons whenever I needed."
+                    </p>
+
+                    <div class="mt-6 flex items-center gap-3">
+
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100" alt="Omar Mahmoud" class="h-10 w-10 rounded-full object-cover">
+
+                        <div>
+                            <h3 class="text-xs font-bold text-[#25243D]">
+                                Omar Mahmoud
+                            </h3>
+
+                            <p class="mt-1 text-[11px] text-[#9998A9]">
+                                Digital marketing student
+                            </p>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Review 3 -->
+                <article class="rounded-2xl bg-white p-6 transition hover:-translate-y-1 hover:shadow-lg">
+
+                    <div class="text-sm tracking-wider text-[#F5A623]">
+                        ★★★★★
+                    </div>
+
+                    <p class="mt-5 text-sm leading-6 text-[#77768B]">
+                        "The lessons made a real difference. The certificate and projects I completed helped me launch my freelance career."
+                    </p>
+
+                    <div class="mt-6 flex items-center gap-3">
+
+                        <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?w=100" alt="Mariam Hassan" class="h-10 w-10 rounded-full object-cover">
+
+                        <div>
+                            <h3 class="text-xs font-bold text-[#25243D]">
+                                Mariam Hassan
+                            </h3>
+
+                            <p class="mt-1 text-[11px] text-[#9998A9]">
+                                Web development student
+                            </p>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Call To Action -->
+    <section class="bg-[#F4F2FF] px-5 pb-20">
+
+        <div class="relative mx-auto flex max-w-7xl flex-col items-start justify-between gap-7 overflow-hidden rounded-[1.5rem] bg-gradient-to-r from-[#6852EF] to-[#8870F7] px-7 py-10 md:flex-row md:items-center md:px-12 md:py-12">
+
+            <div class="pointer-events-none absolute -right-10 -top-28 h-64 w-64 rounded-full border border-white/10"></div>
+
+            <div class="pointer-events-none absolute right-32 -bottom-40 h-72 w-72 rounded-full border border-white/10"></div>
+
+            <div class="relative z-10">
+
+                <h2 class="text-2xl font-extrabold text-white md:text-3xl">
+                    Ready to take your first step?
+                </h2>
+
+                <p class="mt-3 text-sm text-white/80">
+                    Choose a new skill and start learning today.
+                </p>
+
+            </div>
+
+
+            <a href="#courses" class="relative z-10 inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3 text-sm font-bold text-[#7257F5] shadow-sm transition hover:-translate-y-1 hover:bg-[#F5F2FF]">
+                Start learning for free →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="bg-white px-5 pt-12">
+
+        <div class="mx-auto grid max-w-7xl gap-10 sm:grid-cols-2 md:grid-cols-4">
+
+
+            <!-- Brand -->
+            <div>
+
+                <a href="#home" class="inline-flex items-center gap-2">
+
+                    <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-[#7257F5] text-lg font-extrabold text-white">
+                        S
+                    </span>
+
+                    <span class="text-xl font-extrabold text-[#24243D]">
+                        StepUp
+                    </span>
+
+                </a>
+
+                <p class="mt-4 max-w-xs text-xs leading-6 text-[#9695A7]">
+                    Your space to learn, explore, and take one step closer to the future you imagine.
+                </p>
+
+            </div>
+
+
+            <!-- Explore -->
+            <div>
+
+                <h3 class="text-sm font-bold text-[#24243D]">
+                    Explore
+                </h3>
+
+                <div class="mt-5 flex flex-col gap-3 text-xs text-[#85849A]">
+
+                    <a href="#categories" class="transition hover:text-[#7257F5]">
+                        Categories
+                    </a>
+
+                    <a href="#courses" class="transition hover:text-[#7257F5]">
+                        Courses
+                    </a>
+
+                    <a href="#about" class="transition hover:text-[#7257F5]">
+                        About us
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Support -->
+            <div>
+
+                <h3 class="text-sm font-bold text-[#24243D]">
+                    Support
+                </h3>
+
+                <div class="mt-5 flex flex-col gap-3 text-xs text-[#85849A]">
+
+                    <a href="#reviews" class="transition hover:text-[#7257F5]">
+                        FAQs
+                    </a>
+
+                    <a href="#reviews" class="transition hover:text-[#7257F5]">
+                        Contact us
+                    </a>
+
+                    <a href="#home" class="transition hover:text-[#7257F5]">
+                        Privacy policy
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Social Links -->
+            <div>
+
+                <h3 class="text-sm font-bold text-[#24243D]">
+                    Follow us
+                </h3>
+
+                <div class="mt-5 flex flex-col gap-3 text-xs text-[#85849A]">
+
+                    <a href="#" class="transition hover:text-[#7257F5]">
+                        Instagram
+                    </a>
+
+                    <a href="#" class="transition hover:text-[#7257F5]">
+                        Facebook
+                    </a>
+
+                    <a href="#" class="transition hover:text-[#7257F5]">
+                        LinkedIn
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Footer Bottom -->
+        <div class="mx-auto mt-12 flex max-w-7xl flex-col justify-between gap-3 border-t border-[#EFEDFA] py-6 text-[11px] text-[#9695A7] sm:flex-row">
+
+            <p>
+                © 2026 StepUp. All rights reserved.
+            </p>
+
+            <p>
+                Learn today. Build tomorrow.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
